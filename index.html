@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paridhi Jan — Creative Designer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Rounded Floating Glassmorphic Navbar -->
+  <nav class="top-nav" id="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>PARIDHI JAN</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#services">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+      <a href="#contact" class="nav-cta">CONTACT ME</a>
+    </div>
+  </nav>
+
+  <!-- =======================================================
+       1. HERO SECTION (Character + Eye Tracking + Headline Below)
+       ======================================================= -->
+  <header class="hero-section" id="top">
+    <div class="hero-ambient" aria-hidden="true"></div>
+
+    <div class="hero-stage" id="hero-stage">
+      <div class="hero-character-wrap" id="hero-character">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="character-inner" id="character-inner">
+          <img
+            src="assets/character.png"
+            alt="Paridhi 3D Character Portrait"
+            class="hero-character-img"
+          />
+        </div>
+      </div>
+
+      <!-- HI, I'M PARIDHI placed BELOW the character so it is 100% visible -->
+      <h1 class="hero-headline" id="hero-headline" aria-label="HI, I'M PARIDHI">
+        <span class="hl-scroll" data-dir="-1"><span class="hl-word" style="--d: 0.08s">HI,</span></span>
+        <span class="hl-scroll" data-dir="0"><span class="hl-word" style="--d: 0.18s">I'M</span></span>
+        <span class="hl-scroll" data-dir="1"><span class="hl-word" style="--d: 0.28s">PARIDHI</span></span>
+      </h1>
+
+      <div class="hero-bottom-bar" id="hero-bottom">
+        <p class="hero-bio hero-fade" style="--d: 0.38s">
+          Designing digital experiences with creativity and code.
+          Turning ideas into thoughtful designs and functional digital experiences.
+        </p>
+        <a href="#contact" class="pink-pill-btn hero-fade" style="--d: 0.48s">
+          <span>CONTACT ME</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================================================
+       2. BRAND LOGOS + MARQUEE GALLERY
+       ======================================================= -->
+  <section class="logos-marquee-section" aria-label="Clients and Showcase">
+    <div class="brand-strip">
+      <div class="b-logo reveal-up" style="--d: 0s">Cognicity Pvt Ltd</div>
+      <div class="b-logo reveal-up" style="--d: 0.06s">NexMeshIQ</div>
+      <div class="b-logo reveal-up" style="--d: 0.12s">Unique Advertisments</div>
+           <div class="b-logo reveal-up" style="--d: 0.24s">Echelon Dev Society</div>
+      <div class="b-logo reveal-up" style="--d: 0.30s">Google Developers Group</div>
+    </div>
+
+    
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee-track">
+
+    <div class="mq-card mq-1">
+      <img src="assets/cognicity_mockup.png" alt="Cognicity">
+      <span>Cognicity Pvt Ltd</span>
+    </div>
+
+    <div class="mq-card mq-2">
+      <img src="assets/lumi_ai.png" alt="Lumi AI">
+      <span>Lumi AI</span>
+    </div>
+
+    <div class="mq-card mq-3">
+      <img src="assets/eds-mockup.png" alt="Logo Designs">
+      <span>Logo Designs</span>
+    </div>
+
+       <div class="mq-card mq-4">
+      <img src="assets/furno-mockup.png" alt="Furno Furnitures">
+      <span>Furno Furnitures</span>
+    </div>
+
+    <div class="mq-card mq-5">
+      <img src="assets/nexbrain.png" alt="Nexbrain Mobile App">
+      <span>Nexbrain Mobile App</span>
+    </div>
+
+    <div class="mq-card mq-6">
+      <img src="assets/mascot-design.png" alt="Illustrations">
+      <span>Illustrations</span>
+    </div>
+
+    <!-- Duplicate cards for seamless looping -->
+
+<div class="mq-card mq-1" aria-hidden="true">
+  <img src="assets/cognicity_mockup.png" alt="">
+  <span>Cognicity Pvt Ltd</span>
+</div>
+
+<div class="mq-card mq-2" aria-hidden="true">
+  <img src="assets/lumi_ai.png" alt="">
+  <span>Lumi AI</span>
+</div>
+
+<div class="mq-card mq-3" aria-hidden="true">
+  <img src="assets/eds-mockup.png" alt="">
+  <span>Logo Designs</span>
+</div>
+
+<div class="mq-card mq-4" aria-hidden="true">
+  <img src="assets/furno-mockup.png" alt="">
+  <span>Furno Furnitures</span>
+</div>
+
+<div class="mq-card mq-5" aria-hidden="true">
+  <img src="assets/nexbrain.png" alt="">
+  <span>Nexbrain Mobile App</span>
+</div>
+
+<div class="mq-card mq-6" aria-hidden="true">
+  <img src="assets/mascot-design.png" alt="">
+  <span>Illustrations</span>
+</div>
+
+
+
+  </div>
+</div>
+
+  </section>
+
+  <!-- =======================================================
+       3. ABOUT ME SECTION (Cursor-Fill Heading + Scattered Stickers)
+       ======================================================= -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="sticker st-tl" data-speed="-0.16" data-rot="-14" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none">
+          <defs>
+            <radialGradient id="blobGrad" cx="35%" cy="30%" r="65%">
+              <stop offset="0%" stop-color="#fde4ee"/>
+              <stop offset="55%" stop-color="#f4b4cc"/>
+              <stop offset="100%" stop-color="#1e2d5a"/>
+            </radialGradient>
+          </defs>
+          <path d="M44 10c12 2 24 10 22 24-2 12-10 14-8 24 2 8-8 14-18 11-10-3-12-14-22-16-9-2-12-13-6-21 6-8 18-6 22-14 3-6 5-9 10-8Z" fill="url(#blobGrad)"/>
+        </svg>
+      </div>
+
+      <div class="sticker st-tr" data-speed="0.18" data-rot="18" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none">
+          <defs>
+            <linearGradient id="cubeGrad" x1="10" y1="10" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#f4b4cc"/>
+              <stop offset="1" stop-color="#243870"/>
+            </linearGradient>
+          </defs>
+          <rect x="14" y="14" width="52" height="52" rx="14" fill="url(#cubeGrad)" stroke="#f9d5e3" stroke-width="1.5"/>
+          <path d="M14 40h52M40 14v52" stroke="#091024" stroke-opacity="0.35" stroke-width="2"/>
+        </svg>
+      </div>
+
+      <div class="sticker st-bl" data-speed="0.14" data-rot="12" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none">
+          <path d="M40 66s-22-13.5-22-29c0-8.5 6.5-15 14.5-15 4.8 0 8.5 2.4 7.5 2.4s2.7-2.4 7.5-2.4c8 0 14.5 6.5 14.5 15 0 15.5-22 29-22 29Z" fill="#e891b0" stroke="#fde4ee" stroke-width="1.5"/>
+        </svg>
+      </div>
+
+      <div class="sticker st-br" data-speed="-0.17" data-rot="-20" aria-hidden="true">
+        <svg viewBox="0 0 80 80" fill="none">
+          <circle cx="40" cy="40" r="22" fill="#f4b4cc" fill-opacity="0.9"/>
+          <circle cx="40" cy="22" r="10" fill="#f9d5e3"/>
+          <circle cx="58" cy="40" r="10" fill="#f9d5e3"/>
+          <circle cx="40" cy="58" r="10" fill="#f9d5e3"/>
+          <circle cx="22" cy="40" r="10" fill="#f9d5e3"/>
+          <circle cx="40" cy="40" r="9" fill="#132046"/>
+        </svg>
+      </div>
+
+      <div class="sticker st-ml" data-speed="0.22" data-rot="25" aria-hidden="true">
+        <svg viewBox="0 0 60 60" fill="none">
+          <path d="M30 4l5.5 20.5L56 30l-20.5 5.5L30 56l-5.5-20.5L4 30l20.5-5.5L30 4Z" fill="#f9d5e3" fill-opacity="0.85"/>
+        </svg>
+      </div>
+
+      <div class="sticker st-mr" data-speed="-0.2" data-rot="-25" aria-hidden="true">
+        <svg viewBox="0 0 60 60" fill="none">
+          <circle cx="30" cy="30" r="16" stroke="#f4b4cc" stroke-width="6" stroke-opacity="0.8"/>
+        </svg>
+      </div>
+
+      <!-- Interactive Cursor-Fill Heading -->
+      <h2 class="about-outline-title reveal-title" id="about-heading">
+        <span class="about-stroke">ABOUT ME</span>
+        <span class="about-fill" id="about-fill" aria-hidden="true">ABOUT ME</span>
+      </h2>
+
+      <p class="about-copy">
+        <span class="line-reveal" style="--d: 0.05s">Driven by creativity and curiosity,</span>
+        <span class="line-reveal" style="--d: 0.16s">I bring together design and technology to create thoughtful digital experiences.</span>
+        <span class="line-reveal" style="--d: 0.27s">From crafting interfaces to bringing ideas to life with code, I enjoy exploring new ways to make the digital world more intuitive and engaging!</span>
+      </p>
+      <a href="#contact" class="pink-pill-btn reveal-up" style="--d: 0.3s">
+        <span>CONTACT ME</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =======================================================
+       4. TRANSLUCENT GLASS SERVICES SECTION (Pink Text)
+       ======================================================= -->
+  <section class="services-section" id="services">
+    <div class="services-shell glass-panel reveal-scale">
+      <div class="srv-row reveal-row" style="--d: 0s">
+        <span class="srv-num">01</span>
+        <div class="srv-body">
+          <h3 class="srv-name">UI/UX & PRODUCT DESIGN</h3>
+          <p class="srv-desc">Designing intuitive interfaces, thoughtful user journeys, and engaging digital experiences that balance functionality, aesthetics, and user needs.</p>
+        </div>
+      </div>
+
+      <div class="srv-row reveal-row" style="--d: 0.06s">
+        <span class="srv-num">02</span>
+        <div class="srv-body">
+          <h3 class="srv-name">FRONTEND DEVELOPMENT</h3>
+          <p class="srv-desc">Building responsive and functional web interfaces using HTML, CSS, JavaScript, and React.js, bringing design concepts to life through code.</p>
+        </div>
+      </div>
+
+      <div class="srv-row reveal-row" style="--d: 0.12s">
+        <span class="srv-num">03</span>
+        <div class="srv-body">
+          <h3 class="srv-name">BRANDING & VISUAL IDENTITY</h3>
+          <p class="srv-desc">Building distinctive brand identities through creative concepts, custom graphics, typography, colour systems, and cohesive visual language.</p>
+        </div>
+      </div>
+
+      <div class="srv-row reveal-row" style="--d: 0.18s">
+        <span class="srv-num">04</span>
+        <div class="srv-body">
+          <h3 class="srv-name">ILLUSTRATION &amp; DIGITAL ART</h3>
+          <p class="srv-desc">Creating detailed illustrations, expressive characters, and original visual artwork with a strong focus on artistic detail, composition, and visual storytelling.</p>
+        </div>
+      </div>
+
+      <div class="srv-row reveal-row" style="--d: 0.24s">
+        <span class="srv-num">05</span>
+        <div class="srv-body">
+          <h3 class="srv-name">CREATIVE DIRECTION &amp; VISUAL DESIGN</h3>
+          <p class="srv-desc">End-to-end visual direction aligning typography, color systems, and motion into a unified brand experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- =======================================================
+     5. PROJECTS (Sticky Stacking Glass Cards)
+     ======================================================= -->
+
+<section class="projects-section" id="projects">
+  <h2 class="projects-heading reveal-title">PROJECTS</h2>
+
+  <div class="projects-stack" id="projects-stack">
+
+    <!-- PROJECT 01 -->
+    <article class="project-card glass-panel" style="--stack-i: 0;">
+      <div class="p-head">
+        <div class="p-head-left">
+          <span class="p-num">01</span>
+          <div>
+            <span class="p-client">CLIENT</span>
+            <h3 class="p-title">Cognicity Pvt Ltd</h3>
+          </div>
+        </div>
+        <a href="#contact" class="p-live-pill">LIVE PROJECT</a>
+      </div>
+
+      <div class="p-bento">
+        <div class="p-tile pt-1a">
+          <img src="assets/cognicity.jpeg" alt="Cognicity Pvt Ltd preview">
+        </div>
+        <div class="p-tile pt-1b">
+          <img src="assets/cognicity_mockup.png" alt="Cognicity Pvt Ltd preview">
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 02 -->
+    <article class="project-card glass-panel" style="--stack-i: 1;">
+      <div class="p-head">
+        <div class="p-head-left">
+          <span class="p-num">02</span>
+          <div>
+            <span class="p-client">CLIENT</span>
+            <h3 class="p-title">NorbuVerse</h3>
+          </div>
+        </div>
+        <a href="#contact" class="p-live-pill">LIVE PROJECT</a>
+      </div>
+
+      <div class="p-bento">
+        <div class="p-tile pt-2a">
+          <img src="assets/norbu-verse-main.jpeg" alt="NorbuVerse preview">
+        </div>
+        <div class="p-tile pt-2b">
+          <img src="assets/norbuverse-mockup.png" alt="NorbuVerse preview">
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 03 -->
+    <article class="project-card glass-panel" style="--stack-i: 2;">
+      <div class="p-head">
+        <div class="p-head-left">
+          <span class="p-num">03</span>
+          <div>
+            <span class="p-client">CLIENT</span>
+            <h3 class="p-title">Lumi AI</h3>
+          </div>
+        </div>
+        <a href="#contact" class="p-live-pill">LIVE PROJECT</a>
+      </div>
+
+      <div class="p-bento">
+        <div class="p-tile pt-3a">
+          <img src="assets/lumi-ai-main.png" alt="Lumi AI preview">
+        </div>
+        <div class="p-tile pt-3b">
+          <img src="assets/lumi_ai.png" alt="Lumi AI preview">
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 04 -->
+    <article class="project-card glass-panel" style="--stack-i: 3;">
+      <div class="p-head">
+        <div class="p-head-left">
+          <span class="p-num">04</span>
+          <div>
+            <span class="p-client">CLIENT</span>
+            <h3 class="p-title">Branding and Illustration</h3>
+          </div>
+        </div>
+    
+      </div>
+
+      <div class="p-bento">
+        <div class="p-tile pt-4a">
+          <img src="assets/mascot-design.png" alt="Branding and Illustration preview">
+        </div>
+        <div class="p-tile pt-4b">
+          <img src="assets/eds-mockup.png" alt="Branding and Illustration preview">
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+  <!-- =======================================================
+       6. TRANSLUCENT GLASS "LET'S GET IN TOUCH" + CLEAN FOOTER
+       ======================================================= -->
+  <footer class="contact-footer-section" id="contact">
+    <div class="touch-card glass-panel reveal-scale">
+      <div class="touch-left">
+        <h2 class="touch-title reveal-title">LET'S GET<br />IN TOUCH</h2>
+        <a href="mailto:paridhijain2875@gmail.com" class="touch-email reveal-up">paridhijain2875@gmail.com</a>
+      </div>
+      <div class="touch-right reveal-up" style="--d: 0.15s">
+        <a href="mailto:paridhijain2875@gmail.com?subject=Project%20Inquiry%20-%20Portfolio%20'26" class="send-pill">SEND</a>
+      </div>
+    </div>
+
+    <div class="footer-card glass-panel reveal-up">
+      <div class="footer-top">
+        <div class="footer-brand-block">
+          <div class="footer-name">PARIDHI<br />JAIN</div>
+          <p class="footer-tagline">Visual Designer &amp; Creative Developer</p>
+        </div>
+
+        <div class="footer-cols">
+          <div>
+            <h4>SOCIAL</h4>
+            <ul>
+              <li><a href="#contact">Instagram</a></li>
+              <li><a href="#contact">Behance</a></li>
+              <li><a href="#contact">Dribbble</a></li>
+              <li><a href="#contact">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>CONTACT</h4>
+            <ul>
+              <li><a href="mailto:paridhijain2875@gmail.com">paridhijain2875@gmail.com</a></li>
+              <li>Portfolio '26</li>
+              <li>Indore, India</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="geo-strip" aria-hidden="true">
+          <span class="geo g-x"></span>
+          <span class="geo g-dots"><i></i><i></i><i></i><i></i></span>
+          <span class="geo g-circle"></span>
+          <span class="geo g-pill"></span>
+          <span class="geo g-half"></span>
+          <span class="geo g-tri"></span>
+          <span class="geo g-ring"></span>
+        </div>
+        <div class="footer-copy">
+          <span>&copy; 2026 PARIDHI JAIN</span>
+          <span>ALL RIGHTS RESERVED</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
