@@ -58,13 +58,13 @@ To run the project locally:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/paridhijain1234/Portfolio-website.git
+git clone https://github.com/paridhijain1234/Portfolio-website-.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd Portfolio-website
+cd Portfolio-website-
 ```
 
 **3. Run the website**
